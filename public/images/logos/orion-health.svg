@@ -1,0 +1,10 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="18" cy="14" r="2" fill="currentColor"/>
+  <circle cx="12" cy="20" r="1.5" fill="currentColor" opacity="0.7"/>
+  <circle cx="24" cy="20" r="1.5" fill="currentColor" opacity="0.7"/>
+  <circle cx="14" cy="26" r="1.5" fill="currentColor" opacity="0.7"/>
+  <circle cx="22" cy="26" r="1.5" fill="currentColor" opacity="0.7"/>
+  <path d="M15 20H21M18 17V23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <text x="34" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="currentColor">Orion Health</text>
+</svg>
+

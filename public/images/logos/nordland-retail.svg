@@ -1,0 +1,6 @@
+<svg width="130" height="40" viewBox="0 0 130 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="12" width="16" height="16" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+  <path d="M14 12V8L18 10L22 8V12" stroke="currentColor" stroke-width="2" fill="none"/>
+  <text x="36" y="25" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="currentColor">NordlandRetail</text>
+</svg>
+
